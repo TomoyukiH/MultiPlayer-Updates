@@ -3,13 +3,13 @@
     <channel>
         <title>MultiPlayer</title>
         <item>
-            <title>0.1.269</title>
-            <pubDate>Fri, 20 Nov 2026 04:39:36 +0900</pubDate>
+            <title>0.1.270</title>
+            <pubDate>Sun, 22 Nov 2026 16:47:38 +0900</pubDate>
             <link>https://github.com/TomoyukiH/MultiPlayer-Updates</link>
-            <sparkle:version>270</sparkle:version>
-            <sparkle:shortVersionString>0.1.269</sparkle:shortVersionString>
+            <sparkle:version>271</sparkle:version>
+            <sparkle:shortVersionString>0.1.270</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/TomoyukiH/MultiPlayer-Updates/releases/download/v0.1.269/MultiPlayer-0.1.269-universal-beta.zip" length="12701128" type="application/octet-stream" sparkle:edSignature="EcJ3chhHC++kBwceYhE9/Ul/9ZbCvcou5xxg3dQkP9ArCpAurcGZZKRHNtiUoeRaxzbVX3kxRRBuAKEIU8cqDA=="/>
+            <enclosure url="https://github.com/TomoyukiH/MultiPlayer-Updates/releases/download/v0.1.270/MultiPlayer-0.1.270-universal-beta.zip" length="12743725" type="application/octet-stream" sparkle:edSignature="k/byj0fYQGn1ApwtO2rb0o1Dbk2BuTAc6dRTa5L/6D9kB8y+K6AlBybKV9Q4/PRx0WTX8UD17hioJIbYdwFJDQ=="/>
         </item>
     </channel>
 </rss>
