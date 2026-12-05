@@ -1,7 +1,16 @@
-<?xml version="1.0" standalone="yes"?>
+<?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>MultiPlayer</title>
+        <item>
+            <title>0.1.272</title>
+            <pubDate>Sat, 05 Dec 2026 08:31:41 +0000</pubDate>
+            <link>https://github.com/TomoyukiH/MultiPlayer-Updates</link>
+            <sparkle:version>273</sparkle:version>
+            <sparkle:shortVersionString>0.1.272</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/TomoyukiH/MultiPlayer-Updates/releases/download/v0.1.272/MultiPlayer-0.1.272-universal-beta.zip" length="12829311" type="application/octet-stream" sparkle:edSignature="uwG/xPKQCkW2bLRFUioGh6KULrL3pAqSl3LPDN6PaoD81t71f75637acZi2InCL4w6CkJMhoJgAne+EjQCnnAw==" />
+        </item>
         <item>
             <title>0.1.270</title>
             <pubDate>Sun, 22 Nov 2026 16:47:38 +0900</pubDate>
@@ -9,7 +18,7 @@
             <sparkle:version>271</sparkle:version>
             <sparkle:shortVersionString>0.1.270</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/TomoyukiH/MultiPlayer-Updates/releases/download/v0.1.270/MultiPlayer-0.1.270-universal-beta.zip" length="12743725" type="application/octet-stream" sparkle:edSignature="k/byj0fYQGn1ApwtO2rb0o1Dbk2BuTAc6dRTa5L/6D9kB8y+K6AlBybKV9Q4/PRx0WTX8UD17hioJIbYdwFJDQ=="/>
+            <enclosure url="https://github.com/TomoyukiH/MultiPlayer-Updates/releases/download/v0.1.270/MultiPlayer-0.1.270-universal-beta.zip" length="12743725" type="application/octet-stream" sparkle:edSignature="k/byj0fYQGn1ApwtO2rb0o1Dbk2BuTAc6dRTa5L/6D9kB8y+K6AlBybKV9Q4/PRx0WTX8UD17hioJIbYdwFJDQ==" />
         </item>
     </channel>
 </rss>
