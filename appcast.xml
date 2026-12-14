@@ -3,6 +3,15 @@
     <channel>
         <title>MultiPlayer</title>
         <item>
+            <title>0.1.284</title>
+            <pubDate>Mon, 14 Dec 2026 07:49:29 +0000</pubDate>
+            <link>https://github.com/TomoyukiH/MultiPlayer-Updates</link>
+            <sparkle:version>285</sparkle:version>
+            <sparkle:shortVersionString>0.1.284</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/TomoyukiH/MultiPlayer-Updates/releases/download/v0.1.284/MultiPlayer-0.1.284-universal-beta.zip" length="13220176" type="application/octet-stream" sparkle:edSignature="gjMOCfXTmurEIIj6zw3LqEmFHWyvYbAWg8FA9N8h/BnOmFHq0U/Psdj7cUKKJRSgVOOakF+E1t/4y4NBY9s9BQ==" />
+        </item>
+        <item>
             <title>0.1.283</title>
             <pubDate>Mon, 14 Dec 2026 07:41:21 +0000</pubDate>
             <link>https://github.com/TomoyukiH/MultiPlayer-Updates</link>
